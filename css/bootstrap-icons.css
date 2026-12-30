@@ -1,5 +1,5 @@
 @font-face {
-  font-family: "bootstrap-icons";
+  font-family: "bootstrap-icons", sans-serif !important;
   src: url("../fonts/bootstrap-icons.woff2?30af91bf14e37666a085fb8a161ff36d") format("woff2"),
 url("../fonts/bootstrap-icons.woff?30af91bf14e37666a085fb8a161ff36d") format("woff");
 }
