@@ -1,5 +1,5 @@
 @font-face {
-  font-family: "bootstrap-icons", sans-serif !important;
+  font-family: "bootstrap-icons";
   src: url("../fonts/bootstrap-icons.woff2?30af91bf14e37666a085fb8a161ff36d") format("woff2"),
 url("../fonts/bootstrap-icons.woff?30af91bf14e37666a085fb8a161ff36d") format("woff");
 }
@@ -8,7 +8,7 @@ url("../fonts/bootstrap-icons.woff?30af91bf14e37666a085fb8a161ff36d") format("wo
 [class^="bi-"]::before,
 [class*=" bi-"]::before {
   display: inline-block;
-  font-family: bootstrap-icons !important;
+  font-family: bootstrap-icons, sans-serif !important;
   font-style: normal;
   font-weight: normal !important;
   font-variant: normal;
