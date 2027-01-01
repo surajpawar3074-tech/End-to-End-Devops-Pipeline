@@ -1,4 +1,4 @@
-FROM FROM ghcr.io/nginx/nginx-unprivileged:1.30.7-alpine
+FROM ghcr.io/nginx/nginx-unprivileged:1.30.7-alpine
 USER root
 RUN apk upgrade --no-cache
 COPY index.html project-detail.html /usr/share/nginx/html/
