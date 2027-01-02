@@ -7,21 +7,8 @@ A `git push` to GitHub checks the code, builds a Docker image, scans it and depl
 > The live setup may be switched off to avoid AWS cost. The screenshots below were taken while it was running.
 
 ## Architecture
+![Architecture diagram](architecture.png)
 
-```mermaid
-flowchart TD
-    A[Developer: git push] --> B[GitHub webhook]
-    B --> C[Jenkins on EC2]
-    C --> D[SonarQube Cloud quality gate]
-    D --> E[Docker build, non-root image]
-    E --> F[Trivy image scan]
-    F --> G[Amazon ECR]
-    G --> H[Amazon EKS: Deployment + HPA]
-    H --> I[Ingress / AWS Load Balancer]
-    I --> J[Route 53 + ACM: HTTPS website]
-    H --> K[Prometheus + Grafana]
-    K --> L[Email alerts]
-```
 
 ## Tools
 
